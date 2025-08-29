@@ -1,15 +1,18 @@
 {
   "name": "bajaj-finserv-debanshu",
   "version": "1.0.0",
-  "description": "",
+  "description": "Bajaj Finserv REST API for VIT assignment",
   "main": "index.js",
   "scripts": {
     "start": "node index.js"
   },
-  "keywords": [],
-  "author": "",
+  "keywords": ["rest-api", "express", "nodejs", "bajaj-finserv"],
+  "author": "Debanshu Priyadarshan Prusty",
   "license": "ISC",
   "type": "commonjs",
+  "engines": {
+    "node": ">=18.0.0"
+  },
   "dependencies": {
     "express": "^5.1.0"
   }
